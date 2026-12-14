@@ -38,18 +38,18 @@
 
 // Шаг 3
 
-// int score = -1;
+int score = -1;
 
-// string result = score switch 
-// {
-//     >= 35 => "Очень жарко",
-//     >= 25 => "Жарко",
-//     >= 15 => "Комфортно",
-//     >= 0 => "Прохладно",
-//     < 0 => "Мороз"
-// };
+string result = score switch 
+{
+    >= 35 => "Очень жарко",
+    >= 25 => "Жарко",
+    >= 15 => "Комфортно",
+    >= 0 => "Прохладно",
+    < 0 => "Мороз"
+};
 
-// Console.WriteLine(result);
+Console.WriteLine(result);
 
 
 
